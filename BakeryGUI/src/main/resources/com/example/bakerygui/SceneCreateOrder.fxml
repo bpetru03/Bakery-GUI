@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="900.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.bakerygui.SceneCreateOrderController">
+    <top>
+        <VBox alignment="CENTER" prefHeight="619.0" prefWidth="900.0" BorderPane.alignment="CENTER">
+            <children>
+            <HBox prefHeight="100.0" prefWidth="200.0">
+               <children>
+                  <Button mnemonicParsing="false" onAction="#back" text="Back" />
+               </children>
+               <VBox.margin>
+                  <Insets left="10.0" top="10.0" />
+               </VBox.margin>
+            </HBox>
+                <HBox alignment="TOP_CENTER" prefHeight="210.0" prefWidth="590.0" spacing="10.0">
+                    <children>
+                  <VBox prefHeight="107.0" prefWidth="140.0">
+                     <children>
+                        <Label text="Select customer:" />
+                              <ChoiceBox fx:id="chooseCustomer" prefWidth="150.0" />
+                     </children>
+                  </VBox>
+                  <VBox prefHeight="107.0" prefWidth="140.0">
+                     <children>
+                        <Label text="Select employee:" />
+                              <ChoiceBox fx:id="chooseEmployee" prefWidth="150.0" />
+                     </children>
+                  </VBox>
+                  <VBox prefHeight="107.0" prefWidth="162.0">
+                     <children>
+                        <Label text="Select date:" />
+                              <DatePicker fx:id="orderDatePicker" />
+                     </children>
+                  </VBox>
+                    </children>
+                    <VBox.margin>
+                        <Insets left="5.0" right="5.0" top="10.0" />
+                    </VBox.margin>
+                </HBox>
+                <HBox prefHeight="334.0" prefWidth="885.0" spacing="10.0">
+                    <VBox.margin>
+                        <Insets left="15.0" />
+                    </VBox.margin>
+               <children>
+                  <HBox prefHeight="203.0" prefWidth="560.0">
+                     <children>
+                        <VBox prefHeight="203.0" prefWidth="210.0">
+                           <children>
+                              <HBox prefHeight="304.0" prefWidth="206.0">
+                                 <children>
+                                    <VBox prefHeight="200.0" prefWidth="100.0">
+                                       <children>
+                                          <Label text="Product" />
+                                          <ListView fx:id="itemList" prefHeight="262.0" prefWidth="100.0" />
+                                       </children>
+                                    </VBox>
+                                    <VBox prefHeight="300.0" prefWidth="100.0">
+                                       <children>
+                                          <Label text="Quantity" />
+                                          <ListView fx:id="quantityList" prefHeight="275.0" prefWidth="100.0" />
+                                       </children>
+                                    </VBox>
+                                 </children>
+                              </HBox>
+                           </children>
+                        </VBox>
+                        <VBox prefHeight="137.0" prefWidth="330.0">
+                           <children>
+                              <HBox alignment="BOTTOM_LEFT" prefHeight="10.0" prefWidth="319.0">
+                                 <children>
+                                    <Label alignment="BOTTOM_LEFT" text="Select item:" />
+                                 </children>
+                                 <opaqueInsets>
+                                    <Insets />
+                                 </opaqueInsets>
+                              </HBox>
+                              <HBox prefHeight="30.0" prefWidth="319.0" spacing="5.0">
+                                 <children>
+                                    <ChoiceBox fx:id="chooseItem" prefWidth="150.0" />
+                                    <TextField fx:id="quantityTextField" promptText="Enter quantity" />
+                                 </children>
+                              </HBox>
+                              <HBox alignment="TOP_RIGHT" prefHeight="100.0" prefWidth="200.0">
+                                 <children>
+                                    <Button mnemonicParsing="false" onAction="#addItem" text="Add" />
+                                 </children>
+                                 <padding>
+                                    <Insets right="15.0" />
+                                 </padding>
+                              </HBox>
+                           </children>
+                           <padding>
+                              <Insets left="10.0" />
+                           </padding>
+                           <HBox.margin>
+                              <Insets top="15.0" />
+                           </HBox.margin>
+                        </VBox>
+                     </children>
+                  </HBox>
+               </children>
+                </HBox>
+            <HBox alignment="CENTER" prefHeight="170.0" prefWidth="600.0">
+               <children>
+                      <Button mnemonicParsing="false" onAction="#submitOrder" text="Submit Order" />
+               </children>
+            </HBox>
+            </children>
+            <padding>
+                <Insets bottom="15.0" />
+            </padding>
+        </VBox>
+    </top>
+</BorderPane>
